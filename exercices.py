@@ -1,4 +1,4 @@
-"""Jour 0 — exercice de vérification."""
+"""Jour 0 - exercice de vérification."""
 
 NOM = "VOTRE NOM"
 

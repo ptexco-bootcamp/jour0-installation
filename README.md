@@ -1,6 +1,6 @@
-# Jour 0 — Vérifier toute la chaîne
+# Jour 0 - Vérifier toute la chaîne
 
-PTExCO Digital Geosciences Bootcamp 2026–2027
+PTExCO Digital Geosciences Bootcamp 2026-2027
 
 But : prouver que vous savez récupérer un exercice, le modifier, l'envoyer sur GitHub
 et recevoir la correction automatique (coche verte).
